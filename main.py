@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Vibration trend classification and onset estimation.
+"""Classifying a vibration series' trend and estimating its onset.
 
-Entry for make.fun bounty u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08.
+Entry for the make.fun bounty u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08.
 
 Reads every .in file in MAKEFUN_INPUT_DIR (default /input): one UTF-8 JSON line
 {"timestamps": [...], "values": [...]}. Writes the matching .out file in
